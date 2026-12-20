@@ -1,0 +1,15 @@
+{
+  "name": "potok-buyer-portal",
+  "main": ".worker-dist/server/index.js",
+  "compatibility_date": "2026-01-15",
+  "workers_dev": true,
+  "no_bundle": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "potok-orders",
+      "database_id": "REPLACE_WITH_YOUR_D1_ID",
+      "migrations_dir": "drizzle"
+    }
+  ]
+}

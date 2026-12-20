@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.worker-dist/
+.wrangler/
+wrangler.jsonc
+.local/
+.vercel/
+*.sqlite*
+*.log
+.env*
+.DS_Store
+data/brief.md
+coverage/
+test-results/
+playwright-report/
